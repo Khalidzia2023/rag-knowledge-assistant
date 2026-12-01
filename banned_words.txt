@@ -1,0 +1,12 @@
+# One banned word or phrase per line. Lines starting with # are ignored.
+# Matching ignores case and matches whole words only. List plurals separately.
+idiot
+idiots
+stupid
+dumb
+moron
+morons
+shut up
+hate speech
+credit card number
+password

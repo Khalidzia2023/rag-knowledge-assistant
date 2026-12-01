@@ -1,0 +1,16 @@
+term,category,definition
+Accuracy,Evaluation,The share of all predictions that are correct. It can be misleading when one class is much more common than the others.
+Precision,Evaluation,"Of the items the model labelled positive, the share that really are positive."
+Recall,Evaluation,"Of the items that really are positive, the share the model found."
+F1 score,Evaluation,The harmonic mean of precision and recall.
+Confusion matrix,Evaluation,"A table counting true positives, false positives, true negatives and false negatives."
+Mean squared error,Evaluation,A regression loss equal to the average of the squared differences between predictions and true values.
+Epoch,Training,One complete pass through the training dataset.
+Batch size,Training,The number of training examples processed before the model weights are updated.
+Learning rate,Training,A hyperparameter that sets the size of each weight update.
+Regularisation,Training,"Methods that discourage a model from becoming too complex, such as L1 or L2 penalties."
+Feature,Data,A measurable input property that a model uses to make a prediction.
+Label,Data,The correct answer attached to a training example in supervised learning.
+Tokenisation,Language,Splitting text into smaller units called tokens before a model processes it.
+Embedding,Language,"A numeric vector that represents the meaning of a word, sentence or other item."
+Fine-tuning,Language,Further training a pretrained model on a smaller dataset for a particular task.
